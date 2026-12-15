@@ -1,0 +1,178 @@
+# ============================================================
+# SMART COMMERCE - ROOT GITIGNORE
+# Version: 1.0.1
+# ============================================================
+
+# ------------------------------------------------------------
+# 01. Operating Systems
+# ------------------------------------------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+
+# ------------------------------------------------------------
+# 02. Python / FastAPI
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+ENV/
+
+*.egg-info/
+.eggs/
+*.egg
+build/
+dist/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.tox/
+.nox/
+.hypothesis/
+
+# ------------------------------------------------------------
+# 03. Node.js / Next.js
+# ------------------------------------------------------------
+node_modules/
+.next/
+out/
+.turbo/
+.cache/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ------------------------------------------------------------
+# 04. Environment Variables / Credentials
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+credentials.json
+service-account.json
+service-account-*.json
+secrets.json
+secrets/
+.npmrc.local
+.pypirc
+
+# ------------------------------------------------------------
+# 05. IDE / VS Code
+# ------------------------------------------------------------
+.idea/
+*.iml
+
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# ------------------------------------------------------------
+# 06. Docker / Local Infrastructure
+# ------------------------------------------------------------
+.docker/
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+/infrastructure/volumes/
+/infrastructure/data/
+/infrastructure/backups/
+/infrastructure/localstack-data/
+/infrastructure/postgres-data/
+
+# ------------------------------------------------------------
+# 07. Automated Testing / Quality Engineering
+# ------------------------------------------------------------
+coverage/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+playwright-report/
+**/playwright/.cache/
+**/playwright/.auth/
+test-results/
+blob-report/
+
+allure-results/
+allure-report/
+
+**/cypress/screenshots/
+**/cypress/videos/
+**/cypress/downloads/
+
+junit.xml
+pytest-report.xml
+
+# ------------------------------------------------------------
+# 08. AI Engineering
+# ------------------------------------------------------------
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+.ollama/
+.huggingface/
+.promptfoo/
+
+/backend/models/
+/backend/vector_store/
+/backend/chroma_db/
+/backend/faiss_index/
+/tests/ai-evaluation/results/
+/tests/ai-evaluation/reports/
+/tests/ai-evaluation/cache/
+
+# ------------------------------------------------------------
+# 09. Local Databases / Runtime Artifacts
+# ------------------------------------------------------------
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+*.log
+logs/
+tmp/
+temp/
+*.pid
+
+# ------------------------------------------------------------
+# 10. Local Generated Files
+# ------------------------------------------------------------
+/artifacts/
+/reports/
+/downloads/
